@@ -1,0 +1,120 @@
+---
+title: ""
+---
+
+## Who I am {.section-title}
+
+::: {.about-split}
+
+::: {.about-image}
+![](images/3.png){.about-photo}
+:::
+
+::: {.about-text}
+I am 26 years old, Brazilian, and someone who has always been driven by curiosity.
+
+I enjoy learning, observing, and understanding the world around me, especially people, cultures, and the way different experiences shape how we think and act. I have always been very **studious**, but also deeply interested in exploring beyond what is expected.
+
+I love travelling, discovering new places, and stepping into unfamiliar environments. For me, growth comes from movement, from being exposed to different perspectives, different realities, and different ways of living.
+
+More than anything, I would describe myself as someone who is constantly evolving , learning, adapting, and trying to make sense of the world in a more thoughtful and intentional way.
+:::
+
+:::
+
+---
+
+## My professional path {.section-title}
+
+::: {.about-split .reverse}
+
+::: {.about-text}
+I started university at 18, studying **Public Relations**, and very early on I also entered the professional world.
+
+Working while studying shaped the way I see things: it made me more responsible, more practical, and more focused on real impact. I was not only learning concepts, but also applying them, testing them, and understanding how they worked in real contexts.
+
+Over time, my interest in marketing grew into something deeper. I became increasingly interested in strategy, performance, and especially in how decisions could be supported by data.
+
+That is what led me to pursue an **MBA in Marketing**, and later to move towards **Business Analytics**. I believe this decision allows me to connect everything I value: communication, logic, creativity, and decision-making.
+
+Today, I see my work as a combination of these elements: not just executing ideas, but understanding them, improving them, and making them meaningful.
+:::
+
+::: {.about-image}
+![](images/an.jpeg){.about-photo}
+:::
+
+:::
+
+---
+
+## A new chapter: Ireland {.section-title}
+
+::: {.about-split}
+
+::: {.about-image}
+![](images/ireland.jpeg){.about-photo}
+:::
+
+::: {.about-text}
+In 2025 I moved to Ireland and this was one of the most important decisions in my life so far.
+
+I chose to come here to continue my studies and pursue a **Master’s in Business Analytics**, but what I found was much more than that. Living abroad challenged me in ways I had never experienced before.
+
+It taught me independence, resilience, and how to navigate uncertainty. It also expanded my worldview, I **love** being surrounded by different cultures, languages, and ways of thinking has deeply influenced how I see both life and work.
+
+This experience has made me more open, more adaptable, and more aware of the kind of professional (and person) I want to become.
+:::
+
+:::
+
+---
+
+## What defines me {.section-title}
+
+<div class="section-subtitle">
+A few qualities that shape both my personality and the way I approach my work.
+</div>
+
+::: {.about-traits-grid}
+
+::: {.trait-card}
+<div class="trait-icon">📚</div>
+### Studious
+I enjoy learning deeply and constantly developing myself.
+:::
+
+::: {.trait-card}
+<div class="trait-icon">✈️</div>
+### Traveller
+I love discovering new places and stepping outside my comfort zone.
+:::
+
+::: {.trait-card}
+<div class="trait-icon">🌍</div>
+### Curious
+I am genuinely interested in people, cultures, and ideas.
+:::
+
+::: {.trait-card}
+<div class="trait-icon">📈</div>
+### Strategic
+I like connecting insights and structure to support better decisions.
+:::
+
+:::
+
+---
+
+## Looking ahead {.section-title}
+
+::: {.about-highlight}
+
+### Where I am going
+
+I see myself as someone who’s constantly growing and exploring different perspectives, especially through my international experiences.
+
+I’m naturally curious and drawn to understanding people, ideas, and the world around me more deeply. I enjoy making sense of things, connecting what I learn, what I experience, and how I see the world, and turning that into something meaningful in my own way.
+
+More than anything, I value growth, new experiences, and staying open to change while still being true to who I am.
+:::

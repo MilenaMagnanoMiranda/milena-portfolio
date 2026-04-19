@@ -1,0 +1,82 @@
+---
+title: "Social Media Campaign Analysis"
+description: "Marketing work focused on social media strategy, content planning, and performance analysis across different industries."
+author: "Milena Magnano Miranda"
+date: 2025-03-01
+categories: [Marketing, Social Media, Strategy]
+image: /images/behance.png
+---
+
+
+# Social Media & Content Strategy
+
+Work developed across different projects involving **social media strategy, content creation, and performance analysis**.
+
+[View Portfolio on Behance](https://www.behance.net/milenamagnano){.hero-btn .hero-btn-primary target="_blank"}
+
+---
+
+::: {.project-grid}
+
+::: {.project-card}
+## Overview
+
+Throughout my professional experience, I have worked on multiple projects focused on **social media management and strategy**.
+
+These projects involved different industries and audiences, requiring adaptability in tone, positioning, and communication style.
+:::
+
+::: {.project-card}
+## Project focus
+
+- Social media strategy development  
+- Content planning and organisation  
+- Brand positioning and tone of voice  
+- Audience engagement  
+- Performance analysis and KPI tracking  
+:::
+
+:::
+
+---
+
+::: {.project-card}
+## What I worked on
+
+In these projects, I was responsible for building and executing **social media strategies** tailored to each brand.
+
+This included defining content directions, organising editorial calendars, adapting communication to different audiences, and analysing performance to guide improvements.
+
+Working across different niches helped me develop a more flexible and strategic approach to communication and understanding that each brand requires a unique voice and positioning. Most of my work was focused on **Instagram**, but I also have experience with **LinkedIn**, **Twitter/X**, **Pinterest**, and **Facebook**. Besides content creation, I was also responsible for **performance analysis**, using data to understand what worked, what didn’t, and how to improve the strategy over time.
+
+:::
+
+---
+
+::: {.project-grid}
+
+::: {.project-card .soft-tint}
+## Why this experience matters
+
+This work represents an important part of my professional development, especially in connecting **strategy with execution**.
+
+It shows my ability to think beyond isolated posts, focusing instead on how content contributes to brand identity, audience perception, and overall performance.
+:::
+
+::: {.project-card .soft-tint}
+## Key takeaway
+
+One of the main lessons from this experience was understanding that effective social media is not just about posting content but it is about building a consistent narrative, understanding the audience, and making data-informed decisions.
+:::
+
+:::
+
+---
+
+::: {.project-link-box}
+## Visual portfolio
+
+The visual materials, campaigns, and content examples are available in my Behance portfolio.
+
+[Open Behance Portfolio](https://www.behance.net/milenamagnano){.hero-btn .hero-btn-secondary target="_blank"}
+:::

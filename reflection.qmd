@@ -1,0 +1,96 @@
+---
+title: "Reflection"
+format:
+  html:
+    toc: true
+---
+
+::: {.reflection-intro}
+This module allowed me to combine technical learning, professional presentation, and critical reflection in one project.
+
+Building this ePortfolio was not only about creating a website, but also about understanding how digital tools can be used to communicate skills, experience, and academic development in a clear and professional way.
+:::
+
+::: {.reflection-highlight}
+### Main takeaway
+
+More than a technical submission, this portfolio became a way of presenting who I am, what I can do, and how I am developing as a professional. It really made me think about how to connect the different parts of my experience into a coherent narrative that can be easily understood by others.
+
+:::
+
+---
+
+## What I Learned {.section-title}
+
+::: {.reflection-card}
+Throughout the module, I learned how to build and organise a multi-page website using Quarto, while also developing a more structured workflow through Git and GitHub Pages. This helped me understand how content, code, design, and publishing can work together in a single environment.
+
+I also became more aware of the importance of digital structure. Pages such as **About**, **Projects**, **CV**, **Contact**, and **Reflection** are not just separate sections: together, they create a professional narrative. This made me think more carefully about clarity, coherence, and audience.
+:::
+
+---
+
+## Skills I Strengthened {.section-title}
+
+::: {.skills-grid}
+
+::: {.skill-box}
+### Technical Skills
+- Quarto and Markdown  
+- YAML configuration  
+- Git and GitHub Pages  
+- Executable project structure  
+:::
+
+::: {.skill-box}
+### Communication Skills
+- Clearer professional writing  
+- Content organisation  
+- Stronger visual consistency  
+- More intentional self-presentation  
+:::
+
+:::
+
+---
+
+## Challenges and Problem-Solving {.section-title}
+
+::: {.reflection-card}
+One of the most challenging parts of the project was understanding file organisation and path references. Issues such as missing metadata, unresolved image paths, and broken links had a direct impact on the final result. Working through these problems made me more attentive to detail and more confident when troubleshooting technical issues.
+
+Another challenge was balancing design and readability. I wanted the portfolio to look visually polished, but also remain functional, organised, and aligned with the assignment requirements. This process helped me think more critically about hierarchy, navigation, and page layout.
+:::
+
+---
+
+## My Progress {.section-title}
+
+::: {.progress-box}
+| Area | Progress Made |
+|---|---|
+| Technical development | Learned how to structure and publish a Quarto website with project pages |
+| Professional presentation | Improved how I communicate my experience, projects, and academic profile |
+| Problem-solving | Became more confident in identifying and fixing website structure issues |
+:::
+
+---
+
+## What I Would Improve Next {.section-title}
+
+::: {.reflection-card}
+- [x] Improve the presentation of project pages  
+- [x] Strengthen visual storytelling through layout and images  
+- [ ] Add more advanced interactivity and data visualisation  
+- [ ] Continue refining the balance between design and technical depth  
+:::
+
+---
+
+## Final Reflection {.section-title}
+
+::: {.reflection-closing}
+Overall, this module showed me that building an ePortfolio is not only a technical task. It is also an exercise in reflection, organisation, and professional positioning. It brought together communication, design, analytics, and digital publishing in a practical and meaningful way.
+
+This experience encouraged me to approach future academic and professional projects with more confidence, creativity, and attention to detail.
+:::

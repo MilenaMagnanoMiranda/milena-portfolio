@@ -1,0 +1,33 @@
+---
+title: ""
+---
+
+## Let’s connect {.section-title}
+
+::: {.section-subtitle}
+Always open to new opportunities, collaborations, and professional conversations.
+:::
+
+::: {.contact-intro}
+I am always open to new opportunities, collaborations, and professional conversations. If you are looking for someone who combines strategic thinking, creativity, and data-informed decision-making, feel free to reach out.
+:::
+
+::: {.contact-grid}
+
+::: {.contact-card}
+### Email
+
+[milenamagnano@gmail.com](mailto:milenamagnano@gmail.com)
+:::
+
+::: {.contact-card}
+### LinkedIn
+
+[linkedin.com/in/milenamagnanomiranda](https://www.linkedin.com/in/milenamagnanomiranda){target="_blank"}
+:::
+
+:::
+
+::: {.contact-note}
+Based in **Dublin, Ireland** · Open to remote and international opportunities
+:::

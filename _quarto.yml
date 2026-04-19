@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Milena Magnano Miranda"
+  favicon: images/favicon.png
+
+  navbar:
+    logo: images/favicon.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects/index.qmd
+        text: Projects
+      - href: reflection.qmd
+        text: Reflection
+      - href: contact.qmd
+        text: Contact
+    right:
+      - href: cv/milena-cv.pdf
+        text: CV
+        target: _blank
+      - icon: linkedin
+        href: https://www.linkedin.com/in/milenamagnanomiranda
+        target: _blank
+      - icon: github
+        href: https://github.com/MilenaMagnanoMiranda
+        target: _blank
+
+  page-footer:
+    center: |
+      © 2025 Milena Magnano Miranda · Built with Quarto
+
+format:
+  html:
+    theme:
+      - flatly
+      - styles.scss
+    toc: false
+
+execute:
+  freeze: auto

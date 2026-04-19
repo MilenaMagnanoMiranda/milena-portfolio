@@ -1,0 +1,82 @@
+---
+title: "SEO Copywriting Project"
+description: "Content project developed for digital communication, with an emphasis on SEO, clarity, and brand voice."
+author: "Milena Magnano Miranda"
+date: 2025-03-01
+categories: [Copywriting, SEO, Content]
+image: /images/copy.png
+---
+
+## Project
+
+# SEO Copywriting Project
+
+A content-focused project developed for digital communication, combining **SEO thinking**, **clarity**, and **brand voice**.
+
+[Open Project Folder](https://drive.google.com/drive/folders/1320tS7dUh3R8NXi1c-ak0RzAzqYOirny){.hero-btn .hero-btn-primary target="_blank"}
+
+---
+
+::: {.project-grid}
+
+::: {.project-card}
+## Overview
+
+This project focused on creating written content for a digital context, with attention to both **search visibility** and **reader experience**.
+
+The goal was not only to write clearly, but to build content that felt relevant, structured, and aligned with the intended audience.
+:::
+
+::: {.project-card}
+## Project focus
+
+- SEO-oriented writing  
+- Clear and engaging structure  
+- Audience relevance  
+- Consistency in tone of voice  
+- Digital communication strategy
+:::
+
+:::
+
+---
+
+::: {.project-card}
+## What I developed
+
+Through this project, I worked on the connection between **content creation** and **strategic communication**.
+
+It involved thinking carefully about how writing can support visibility, readability, and brand positioning at the same time.
+
+It also strengthened my understanding of how SEO is not only technical, but also closely related to structure, intention, and the way information is presented to real people.
+:::
+
+---
+
+::: {.project-grid}
+
+::: {.project-card .soft-tint}
+## Why this project matters
+
+This project reflects an important part of my profile: the ability to combine **communication** with **strategy**.
+
+It shows how I approach content not only as writing, but as something that can support business goals, user experience, and digital performance.
+:::
+
+::: {.project-card .soft-tint}
+## Key takeaway
+
+One of the main lessons from this work was understanding that effective copywriting is not just about writing well — it is about writing with intention, structure, and purpose.
+:::
+
+:::
+
+---
+
+::: {.project-link-box}
+## Project files
+
+The materials related to this project are available in the folder below.
+
+[View Google Drive Folder](https://drive.google.com/drive/folders/1320tS7dUh3R8NXi1c-ak0RzAzqYOirny){.hero-btn .hero-btn-secondary target="_blank"}
+:::

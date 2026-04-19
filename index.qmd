@@ -1,0 +1,142 @@
+---
+title: ""
+---
+
+::: {.home-hero}
+::: {.home-hero-image}
+![](images/2.png){.hero-photo}
+:::
+
+::: {.home-hero-text}
+
+<span class="hero-kicker">Marketing · Business Analytics · Strategy</span>
+
+# Hello, my name is Milena!
+
+<div class="hero-lead">
+I am a marketing professional with a growing interest in <strong>Business Analytics</strong>. My work brings together communication, strategic thinking, and a genuine curiosity about how data can support better decisions.
+</div>
+
+<div class="hero-links">
+<a href="https://www.linkedin.com/in/milenamagnanomiranda" target="_blank">LinkedIn</a>
+<span>·</span>
+<a href="https://github.com/MilenaMagnanoMiranda" target="_blank">GitHub</a>
+<span>·</span>
+<a href="contact.qmd">Contact</a>
+</div>
+
+:::
+:::
+
+::: {.hero-tags}
+<span class="mini-tag">Strategic Marketing</span>
+<span class="mini-tag">Business Analytics</span>
+<span class="mini-tag">International Perspective</span>
+<span class="mini-tag">Curious Mindset</span>
+:::
+
+::: {.hero-note}
+This portfolio reflects not only what I have studied and worked on, but also who I am becoming through learning, change, and new experiences.
+:::
+
+---
+
+## A little about what I do {.section-title}
+
+<div class="section-subtitle">
+My work is shaped by communication, analysis, and strategy. I enjoy connecting ideas, people, and information in ways that create clarity and real value.
+</div>
+
+::: {.card-grid}
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/stra.png" alt="Selected projects icon" class="custom-icon"></div>
+### Strategic marketing
+I enjoy thinking about positioning, audience understanding, and the bigger purpose behind a brand. For me, good marketing is not only creative, but also intentional and well grounded.
+:::
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/light.png" alt="Selected projects icon" class="custom-icon"></div>
+### Insight & analysis
+I am especially interested in the way data can make things clearer. I like using analysis to understand performance, identify opportunities, and support more confident decisions.
+:::
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/globo.png" alt="Selected projects icon" class="custom-icon"></div>
+### Global perspective
+Living abroad has expanded the way I see the world and the way I work. It has made me more adaptable, more open, and even more curious about people, ideas, and different perspectives.
+:::
+
+:::
+
+---
+
+## Beyond the professional title {.section-title}
+
+::: {.home-split}
+
+::: {.quote-card}
+<div class="quote-mark">“</div>
+A mind that is stretched by a new experience can never go back to its old dimensions.
+
+<div class="quote-author">Oliver Wendell Holmes Sr.</div>
+:::
+
+::: {.home-panel}
+### What matters to me
+
+- Clear and thoughtful communication  
+- Creativity grounded in evidence  
+- Curiosity with purpose  
+- Human connection and cultural exchange  
+- Work that feels meaningful and useful
+:::
+
+:::
+
+---
+
+## What you will find here {.section-title}
+
+<div class="section-subtitle">
+This portfolio was created to present both my professional path and a little of who I am beyond my CV.
+</div>
+
+::: {.card-grid}
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/ccc.png" alt="Selected projects icon" class="custom-icon"></div>
+### Selected projects
+A closer look at projects connected to strategy, analytics, and business thinking, with a focus on how ideas can be applied in practice.
+:::
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/bbb.png" alt="Academic path icon" class="custom-icon"></div>
+### Academic path
+My educational background, the experiences that shaped me, and the transition that brought me to Ireland.
+:::
+
+::: {.soft-card}
+<div class="card-icon"><img src="images/aaa.png" alt="Personal perspective icon" class="custom-icon"></div>
+### Personal perspective
+The values, curiosity, and motivation that influence the way I approach work, learning, and new challenges.
+:::
+
+:::
+
+---
+
+## Looking ahead {.section-title}
+
+::: {.gradient-band}
+### Where I am heading
+
+I am building a path that brings together **marketing expertise**, **analytical capability**, and an increasingly business strategic perspective.
+
+My goal is to keep growing into a professional who can turn data into insight, insight into strategy, and strategy into decisions that create real business value.
+
+<div class="hero-actions">
+<a href="projects/index.qmd" class="hero-btn hero-btn-primary">View My Work</a>
+<a href="contact.qmd" class="hero-btn hero-btn-secondary">Get in Touch</a>
+</div>
+:::

@@ -1,0 +1,373 @@
+[
+  {
+    "objectID": "reflection.html",
+    "href": "reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "This module allowed me to combine technical learning, professional presentation, and critical reflection in one project.\nBuilding this ePortfolio was not only about creating a website, but also about understanding how digital tools can be used to communicate skills, experience, and academic development in a clear and professional way."
+  },
+  {
+    "objectID": "reflection.html#what-i-learned",
+    "href": "reflection.html#what-i-learned",
+    "title": "Reflection",
+    "section": "What I Learned",
+    "text": "What I Learned\n\nThroughout the module, I learned how to build and organise a multi-page website using Quarto, while also developing a more structured workflow through Git and GitHub Pages. This helped me understand how content, code, design, and publishing can work together in a single environment.\nI also became more aware of the importance of digital structure. Pages such as About, Projects, CV, Contact, and Reflection are not just separate sections: together, they create a professional narrative. This made me think more carefully about clarity, coherence, and audience."
+  },
+  {
+    "objectID": "reflection.html#skills-i-strengthened",
+    "href": "reflection.html#skills-i-strengthened",
+    "title": "Reflection",
+    "section": "Skills I Strengthened",
+    "text": "Skills I Strengthened\n\n\nTechnical Skills\n\nQuarto and Markdown\n\nYAML configuration\n\nGit and GitHub Pages\n\nExecutable project structure\n\n\n\n\nCommunication Skills\n\nClearer professional writing\n\nContent organisation\n\nStronger visual consistency\n\nMore intentional self-presentation"
+  },
+  {
+    "objectID": "reflection.html#challenges-and-problem-solving",
+    "href": "reflection.html#challenges-and-problem-solving",
+    "title": "Reflection",
+    "section": "Challenges and Problem-Solving",
+    "text": "Challenges and Problem-Solving\n\nOne of the most challenging parts of the project was understanding file organisation and path references. Issues such as missing metadata, unresolved image paths, and broken links had a direct impact on the final result. Working through these problems made me more attentive to detail and more confident when troubleshooting technical issues.\nAnother challenge was balancing design and readability. I wanted the portfolio to look visually polished, but also remain functional, organised, and aligned with the assignment requirements. This process helped me think more critically about hierarchy, navigation, and page layout."
+  },
+  {
+    "objectID": "reflection.html#my-progress",
+    "href": "reflection.html#my-progress",
+    "title": "Reflection",
+    "section": "My Progress",
+    "text": "My Progress\n\n\n\n\n\n\n\n\nArea\nProgress Made\n\n\n\n\nTechnical development\nLearned how to structure and publish a Quarto website with project pages\n\n\nProfessional presentation\nImproved how I communicate my experience, projects, and academic profile\n\n\nProblem-solving\nBecame more confident in identifying and fixing website structure issues"
+  },
+  {
+    "objectID": "reflection.html#what-i-would-improve-next",
+    "href": "reflection.html#what-i-would-improve-next",
+    "title": "Reflection",
+    "section": "What I Would Improve Next",
+    "text": "What I Would Improve Next\n\n\nImprove the presentation of project pages\n\nStrengthen visual storytelling through layout and images\n\nAdd more advanced interactivity and data visualisation\n\nContinue refining the balance between design and technical depth"
+  },
+  {
+    "objectID": "reflection.html#final-reflection",
+    "href": "reflection.html#final-reflection",
+    "title": "Reflection",
+    "section": "Final Reflection",
+    "text": "Final Reflection\n\nOverall, this module showed me that building an ePortfolio is not only a technical task. It is also an exercise in reflection, organisation, and professional positioning. It brought together communication, design, analytics, and digital publishing in a practical and meaningful way.\nThis experience encouraged me to approach future academic and professional projects with more confidence, creativity, and attention to detail."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "",
+    "text": "This notebook evaluates a zero-shot generative AI approach for binary sentiment classification of McDonald’s customer reviews.\nThe goal is to classify reviews into:\n\nNEGATIVE (1–2 stars)\nPOSITIVE (4–5 stars)\n\nNeutral reviews (3 stars) are excluded to reduce ambiguity."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#objective",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#objective",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "",
+    "text": "This notebook evaluates a zero-shot generative AI approach for binary sentiment classification of McDonald’s customer reviews.\nThe goal is to classify reviews into:\n\nNEGATIVE (1–2 stars)\nPOSITIVE (4–5 stars)\n\nNeutral reviews (3 stars) are excluded to reduce ambiguity."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#approach",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#approach",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Approach",
+    "text": "Approach\nUnlike BERT, this approach does not involve supervised fine-tuning. Instead, it uses zero-shot prompting, where the model receives a natural language instruction and returns a sentiment label directly.\nThe model used is Llama 3 via Ollama, running locally."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#why-local-execution-was-necessary",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#why-local-execution-was-necessary",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Why local execution was necessary",
+    "text": "Why local execution was necessary\nThe prediction step was executed locally because Ollama runs through a local server endpoint (localhost:11434), which cannot be accessed from Google Colab.\nFor this reason, the workflow was split into two stages:\n\nLocal inference in Spyder\n\nA held-out CSV file containing test reviews was loaded\nPredictions were generated using Ollama / Llama 3\nA new CSV file was saved with the predicted labels\n\nEvaluation in the notebook\n\nThe CSV with predictions was loaded\nMetrics, confusion matrix, and interpretation were computed here\n\n\nThis keeps the workflow reproducible while accurately reflecting the technical constraint of local Ollama inference."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#prompt-used",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#prompt-used",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Prompt used",
+    "text": "Prompt used\nThe following zero-shot prompt was used for all reviews:\nYou are a strict sentiment classifier for McDonald’s customer reviews.\nTask: Classify the review as POSITIVE or NEGATIVE.\nRules: Return ONLY one word: POSITIVE or NEGATIVE. No extra text.\nReview: {text}\nAnswer:\nThe temperature was fixed at 0.0 to make outputs deterministic and reproducible."
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#local-inference-script-used-in-spyder",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#local-inference-script-used-in-spyder",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Local inference script used in Spyder",
+    "text": "Local inference script used in Spyder\nThe following script was executed locally in Spyder to generate predictions with Ollama.\n\nimport pandas as pd\nimport requests\nimport time\n\nMODEL_NAME = \"llama3\"\nOLLAMA_URL = \"http://localhost:11434/api/generate\"\n\nINPUT_CSV = r\"C:\\Users\\milen\\Downloads\\mcd_test_only.csv\"\nOUTPUT_CSV = r\"C:\\Users\\milen\\Downloads\\mcd_test_with_ollama_preds_500.csv\"\n\nTEMPERATURE = 0.0\nTIMEOUT_SECONDS = 120\nMAX_ROWS = 500\n\ndf = pd.read_csv(INPUT_CSV)\ndf = df.head(MAX_ROWS).copy()\n\ndef classify_review(text: str) -&gt; str:\n    prompt = f\"\"\"\nYou are a strict sentiment classifier for McDonald's customer reviews.\n\nTask: Classify the review as POSITIVE or NEGATIVE.\n\nRules:\n- Return ONLY one word: POSITIVE or NEGATIVE.\n- No extra text.\n\nReview: {text}\n\nAnswer:\n\"\"\"\n    try:\n        response = requests.post(\n            OLLAMA_URL,\n            json={\n                \"model\": MODEL_NAME,\n                \"prompt\": prompt,\n                \"temperature\": TEMPERATURE,\n                \"stream\": False\n            },\n            timeout=TIMEOUT_SECONDS\n        )\n\n        result = response.json()[\"response\"].strip().upper()\n\n        if result not in [\"POSITIVE\", \"NEGATIVE\"]:\n            return \"UNKNOWN\"\n\n        return result\n\n    except Exception:\n        return \"UNKNOWN\"\n\npredictions = []\n\nfor i, row in df.iterrows():\n    pred = classify_review(row[\"review\"])\n    predictions.append(pred)\n\n    if i % 20 == 0:\n        print(f\"Processed {i} reviews\")\n\n    time.sleep(0.2)\n\ndf[\"ollama_pred_text\"] = predictions\ndf.to_csv(OUTPUT_CSV, index=False)\n\nprint(\"Saved to:\", OUTPUT_CSV)\nprint(df[\"ollama_pred_text\"].value_counts(dropna=False))"
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#evaluation-dataset-used-in-this-notebook",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#evaluation-dataset-used-in-this-notebook",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Evaluation dataset used in this notebook",
+    "text": "Evaluation dataset used in this notebook\nThe file used below is the output generated after local inference in Spyder.\nIt contains:\n\nthe original held-out reviews\nthe true binary labels\nthe Ollama predicted labels\n\nThe evaluation in the next sections is based on this saved output file.\n\nfrom google.colab import files\nuploaded = files.upload()\n\n\n     \n     \n      Upload widget is only available when the cell has been executed in the\n      current browser session. Please rerun this cell to enable.\n      \n       \n\n\nSaving mcd_test_with_ollama_preds_500_partial.csv to mcd_test_with_ollama_preds_500_partial (2).csv\n\n\n\nimport pandas as pd\n\nfilename = list(uploaded.keys())[0]\ndf = pd.read_csv(f\"/content/{filename}\")\n\nprint(\"Rows loaded:\", len(df))\ndf.head()\n\nRows loaded: 500\n\n\n\n    \n\n\n\n\n\n\nreview\nlabel\nollama_pred_text\n\n\n\n\n0\nYummy fries\n1\nPOSITIVE\n\n\n1\nWhy is it that I order my food and had to wait...\n0\nNEGATIVE\n\n\n2\nIt's a decent McDonald's. The issue is its lo...\n1\nNEGATIVE\n\n\n3\nPoor\n0\nNEGATIVE\n\n\n4\nExcellent\n1\nPOSITIVE"
+  },
+  {
+    "objectID": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#evaluation-strategy",
+    "href": "projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html#evaluation-strategy",
+    "title": "GenAI Sentiment Classification with Ollama (Llama 3)",
+    "section": "Evaluation strategy",
+    "text": "Evaluation strategy\nTwo forms of evaluation are reported:\n\nOverall accuracy on all 500 rows\n\nIncludes invalid outputs such as UNKNOWN\nThese are treated as incorrect predictions\n\nClass-level metrics on valid outputs only\n\nOnly predictions equal to NEGATIVE or POSITIVE\nUsed for precision, recall, F1-score, and confusion matrix\n\n\nThis makes the evaluation transparent and consistent with the report.\n\nfrom sklearn.metrics import classification_report, confusion_matrix, accuracy_score\n\ndf[\"true_text\"] = df[\"label\"].map({0: \"NEGATIVE\", 1: \"POSITIVE\"})\n\nprint(\"Total rows:\", len(df))\nprint(\"\\nRaw prediction counts:\")\nprint(df[\"ollama_pred_text\"].value_counts(dropna=False))\n\nTotal rows: 500\n\nRaw prediction counts:\nollama_pred_text\nNEGATIVE    288\nPOSITIVE    210\nUNKNOWN       2\nName: count, dtype: int64\n\n\n\nvalid_labels = [\"NEGATIVE\", \"POSITIVE\"]\nvalid = df[df[\"ollama_pred_text\"].isin(valid_labels)].copy()\n\nn_total = len(df)\nn_valid = len(valid)\nn_invalid = n_total - n_valid\n\nprint(\"Valid rows:\", n_valid)\nprint(\"Invalid / non-compliant rows:\", n_invalid)\n\nValid rows: 498\nInvalid / non-compliant rows: 2\n\n\n\noverall_accuracy = (df[\"true_text\"] == df[\"ollama_pred_text\"]).mean()\nvalid_accuracy = accuracy_score(valid[\"true_text\"], valid[\"ollama_pred_text\"])\n\nprint(f\"Overall accuracy (all rows, UNKNOWN = incorrect): {overall_accuracy:.4f}\")\nprint(f\"Accuracy on valid outputs only: {valid_accuracy:.4f}\")\n\nOverall accuracy (all rows, UNKNOWN = incorrect): 0.9200\nAccuracy on valid outputs only: 0.9237\n\n\n\nprint(\n    classification_report(\n        valid[\"true_text\"],\n        valid[\"ollama_pred_text\"],\n        labels=[\"NEGATIVE\", \"POSITIVE\"],\n        digits=4,\n        zero_division=0\n    )\n)\n\n              precision    recall  f1-score   support\n\n    NEGATIVE     0.8889    0.9771    0.9309       262\n    POSITIVE     0.9714    0.8644    0.9148       236\n\n    accuracy                         0.9237       498\n   macro avg     0.9302    0.9208    0.9229       498\nweighted avg     0.9280    0.9237    0.9233       498\n\n\n\n\nreport_valid = classification_report(\n    valid[\"true_text\"],\n    valid[\"ollama_pred_text\"],\n    labels=[\"NEGATIVE\", \"POSITIVE\"],\n    output_dict=True,\n    zero_division=0\n)\n\nclass_table = pd.DataFrame({\n    \"Class\": [\"NEGATIVE\", \"POSITIVE\"],\n    \"Precision\": [\n        report_valid[\"NEGATIVE\"][\"precision\"],\n        report_valid[\"POSITIVE\"][\"precision\"]\n    ],\n    \"Recall\": [\n        report_valid[\"NEGATIVE\"][\"recall\"],\n        report_valid[\"POSITIVE\"][\"recall\"]\n    ],\n    \"F1-score\": [\n        report_valid[\"NEGATIVE\"][\"f1-score\"],\n        report_valid[\"POSITIVE\"][\"f1-score\"]\n    ],\n    \"Support\": [\n        int(report_valid[\"NEGATIVE\"][\"support\"]),\n        int(report_valid[\"POSITIVE\"][\"support\"])\n    ]\n}).round(4)\n\noverall_table = pd.DataFrame({\n    \"Metric\": [\n        \"Accuracy (all rows)\",\n        \"Accuracy (valid outputs only)\",\n        \"Macro F1 (valid outputs only)\",\n        \"Weighted F1 (valid outputs only)\",\n        \"UNKNOWN outputs\"\n    ],\n    \"Value\": [\n        round(overall_accuracy, 4),\n        round(valid_accuracy, 4),\n        round(report_valid[\"macro avg\"][\"f1-score\"], 4),\n        round(report_valid[\"weighted avg\"][\"f1-score\"], 4),\n        n_invalid\n    ]\n})\n\nclass_table, overall_table\n\n(      Class  Precision  Recall  F1-score  Support\n 0  NEGATIVE     0.8889  0.9771    0.9309      262\n 1  POSITIVE     0.9714  0.8644    0.9148      236,\n                              Metric   Value\n 0               Accuracy (all rows)  0.9200\n 1     Accuracy (valid outputs only)  0.9237\n 2     Macro F1 (valid outputs only)  0.9229\n 3  Weighted F1 (valid outputs only)  0.9233\n 4                   UNKNOWN outputs  2.0000)\n\n\n\nimport matplotlib.pyplot as plt\n\nplt.figure(figsize=(5, 4))\nplt.imshow(cm, interpolation=\"nearest\")\nplt.title(\"Confusion Matrix (Ollama / Llama 3 - valid outputs only)\")\nplt.xticks([0, 1], [\"Pred NEGATIVE\", \"Pred POSITIVE\"])\nplt.yticks([0, 1], [\"True NEGATIVE\", \"True POSITIVE\"])\n\nfor i in range(2):\n    for j in range(2):\n        plt.text(j, i, str(cm[i, j]), ha=\"center\", va=\"center\")\n\nplt.colorbar()\nplt.tight_layout()\nplt.show()"
+  },
+  {
+    "objectID": "projects/list/marketing.html",
+    "href": "projects/list/marketing.html",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "Work developed across different projects involving social media strategy, content creation, and performance analysis.\nView Portfolio on Behance\n\n\n\n\nThroughout my professional experience, I have worked on multiple projects focused on social media management and strategy.\nThese projects involved different industries and audiences, requiring adaptability in tone, positioning, and communication style.\n\n\n\n\nSocial media strategy development\n\nContent planning and organisation\n\nBrand positioning and tone of voice\n\nAudience engagement\n\nPerformance analysis and KPI tracking\n\n\n\n\n\n\n\nIn these projects, I was responsible for building and executing social media strategies tailored to each brand.\nThis included defining content directions, organising editorial calendars, adapting communication to different audiences, and analysing performance to guide improvements.\nWorking across different niches helped me develop a more flexible and strategic approach to communication and understanding that each brand requires a unique voice and positioning. Most of my work was focused on Instagram, but I also have experience with LinkedIn, Twitter/X, Pinterest, and Facebook. Besides content creation, I was also responsible for performance analysis, using data to understand what worked, what didn’t, and how to improve the strategy over time.\n\n\n\n\n\nThis work represents an important part of my professional development, especially in connecting strategy with execution.\nIt shows my ability to think beyond isolated posts, focusing instead on how content contributes to brand identity, audience perception, and overall performance.\n\n\n\nOne of the main lessons from this experience was understanding that effective social media is not just about posting content but it is about building a consistent narrative, understanding the audience, and making data-informed decisions.\n\n\n\n\n\nThe visual materials, campaigns, and content examples are available in my Behance portfolio.\nOpen Behance Portfolio"
+  },
+  {
+    "objectID": "projects/list/marketing.html#overview",
+    "href": "projects/list/marketing.html#overview",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "Throughout my professional experience, I have worked on multiple projects focused on social media management and strategy.\nThese projects involved different industries and audiences, requiring adaptability in tone, positioning, and communication style."
+  },
+  {
+    "objectID": "projects/list/marketing.html#project-focus",
+    "href": "projects/list/marketing.html#project-focus",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "Social media strategy development\n\nContent planning and organisation\n\nBrand positioning and tone of voice\n\nAudience engagement\n\nPerformance analysis and KPI tracking"
+  },
+  {
+    "objectID": "projects/list/marketing.html#what-i-worked-on",
+    "href": "projects/list/marketing.html#what-i-worked-on",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "In these projects, I was responsible for building and executing social media strategies tailored to each brand.\nThis included defining content directions, organising editorial calendars, adapting communication to different audiences, and analysing performance to guide improvements.\nWorking across different niches helped me develop a more flexible and strategic approach to communication and understanding that each brand requires a unique voice and positioning. Most of my work was focused on Instagram, but I also have experience with LinkedIn, Twitter/X, Pinterest, and Facebook. Besides content creation, I was also responsible for performance analysis, using data to understand what worked, what didn’t, and how to improve the strategy over time."
+  },
+  {
+    "objectID": "projects/list/marketing.html#why-this-experience-matters",
+    "href": "projects/list/marketing.html#why-this-experience-matters",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "This work represents an important part of my professional development, especially in connecting strategy with execution.\nIt shows my ability to think beyond isolated posts, focusing instead on how content contributes to brand identity, audience perception, and overall performance."
+  },
+  {
+    "objectID": "projects/list/marketing.html#key-takeaway",
+    "href": "projects/list/marketing.html#key-takeaway",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "One of the main lessons from this experience was understanding that effective social media is not just about posting content but it is about building a consistent narrative, understanding the audience, and making data-informed decisions."
+  },
+  {
+    "objectID": "projects/list/marketing.html#visual-portfolio",
+    "href": "projects/list/marketing.html#visual-portfolio",
+    "title": "Social Media Campaign Analysis",
+    "section": "",
+    "text": "The visual materials, campaigns, and content examples are available in my Behance portfolio.\nOpen Behance Portfolio"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "\nProjects that reflect how I think, create, and analyse.\n",
+    "section": "",
+    "text": "Selected Work\n\n\nProjects that reflect how I think, create, and analyse.\n\n\nA curated selection of academic and professional work across marketing, strategy, communication, and analytics.\n\n\nThese projects represent different parts of my journey so far: from analytical work in Python to marketing and content-focused projects connected to performance, creativity, and decision-making.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExploratory Data Analysis with Python\n\n\nA Python-based project focused on data cleaning, exploratory analysis, visualisation, and insight generation.\n\n\n\n\n\n\n\n\n\n\n\n\nSocial Media Campaign Analysis\n\n\nA marketing project centred on campaign performance, KPI tracking, and data-informed optimisation.\n\n\n\n\n\n\n\n\n\n\n\n\nSEO Copywriting Project\n\n\nA content-focused project developed for digital communication, with an emphasis on SEO, clarity, and brand voice.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Milena Magnano Miranda",
+    "section": "",
+    "text": "Always open to new opportunities, collaborations, and professional conversations.\n\n\nI am always open to new opportunities, collaborations, and professional conversations. If you are looking for someone who combines strategic thinking, creativity, and data-informed decision-making, feel free to reach out.\n\n\n\n\nmilenamagnano@gmail.com\n\n\n\nlinkedin.com/in/milenamagnanomiranda\n\n\n\nBased in Dublin, Ireland · Open to remote and international opportunities"
+  },
+  {
+    "objectID": "contact.html#lets-connect",
+    "href": "contact.html#lets-connect",
+    "title": "Milena Magnano Miranda",
+    "section": "",
+    "text": "Always open to new opportunities, collaborations, and professional conversations.\n\n\nI am always open to new opportunities, collaborations, and professional conversations. If you are looking for someone who combines strategic thinking, creativity, and data-informed decision-making, feel free to reach out.\n\n\n\n\nmilenamagnano@gmail.com\n\n\n\nlinkedin.com/in/milenamagnanomiranda\n\n\n\nBased in Dublin, Ireland · Open to remote and international opportunities"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Milena Magnano Miranda",
+    "section": "",
+    "text": "I am 26 years old, Brazilian, and someone who has always been driven by curiosity.\nI enjoy learning, observing, and understanding the world around me, especially people, cultures, and the way different experiences shape how we think and act. I have always been very studious, but also deeply interested in exploring beyond what is expected.\nI love travelling, discovering new places, and stepping into unfamiliar environments. For me, growth comes from movement, from being exposed to different perspectives, different realities, and different ways of living.\nMore than anything, I would describe myself as someone who is constantly evolving , learning, adapting, and trying to make sense of the world in a more thoughtful and intentional way."
+  },
+  {
+    "objectID": "about.html#who-i-am",
+    "href": "about.html#who-i-am",
+    "title": "Milena Magnano Miranda",
+    "section": "",
+    "text": "I am 26 years old, Brazilian, and someone who has always been driven by curiosity.\nI enjoy learning, observing, and understanding the world around me, especially people, cultures, and the way different experiences shape how we think and act. I have always been very studious, but also deeply interested in exploring beyond what is expected.\nI love travelling, discovering new places, and stepping into unfamiliar environments. For me, growth comes from movement, from being exposed to different perspectives, different realities, and different ways of living.\nMore than anything, I would describe myself as someone who is constantly evolving , learning, adapting, and trying to make sense of the world in a more thoughtful and intentional way."
+  },
+  {
+    "objectID": "about.html#my-professional-path",
+    "href": "about.html#my-professional-path",
+    "title": "Milena Magnano Miranda",
+    "section": "My professional path",
+    "text": "My professional path\n\n\nI started university at 18, studying Public Relations, and very early on I also entered the professional world.\nWorking while studying shaped the way I see things: it made me more responsible, more practical, and more focused on real impact. I was not only learning concepts, but also applying them, testing them, and understanding how they worked in real contexts.\nOver time, my interest in marketing grew into something deeper. I became increasingly interested in strategy, performance, and especially in how decisions could be supported by data.\nThat is what led me to pursue an MBA in Marketing, and later to move towards Business Analytics. I believe this decision allows me to connect everything I value: communication, logic, creativity, and decision-making.\nToday, I see my work as a combination of these elements: not just executing ideas, but understanding them, improving them, and making them meaningful."
+  },
+  {
+    "objectID": "about.html#a-new-chapter-ireland",
+    "href": "about.html#a-new-chapter-ireland",
+    "title": "Milena Magnano Miranda",
+    "section": "A new chapter: Ireland",
+    "text": "A new chapter: Ireland\n\n\n\n\n\nIn 2025 I moved to Ireland and this was one of the most important decisions in my life so far.\nI chose to come here to continue my studies and pursue a Master’s in Business Analytics, but what I found was much more than that. Living abroad challenged me in ways I had never experienced before.\nIt taught me independence, resilience, and how to navigate uncertainty. It also expanded my worldview, I love being surrounded by different cultures, languages, and ways of thinking has deeply influenced how I see both life and work.\nThis experience has made me more open, more adaptable, and more aware of the kind of professional (and person) I want to become."
+  },
+  {
+    "objectID": "about.html#what-defines-me",
+    "href": "about.html#what-defines-me",
+    "title": "Milena Magnano Miranda",
+    "section": "What defines me",
+    "text": "What defines me\n\nA few qualities that shape both my personality and the way I approach my work.\n\n\n\n\n📚\n\n\nStudious\nI enjoy learning deeply and constantly developing myself.\n\n\n\n\n✈️\n\n\nTraveller\nI love discovering new places and stepping outside my comfort zone.\n\n\n\n\n🌍\n\n\nCurious\nI am genuinely interested in people, cultures, and ideas.\n\n\n\n\n📈\n\n\nStrategic\nI like connecting insights and structure to support better decisions."
+  },
+  {
+    "objectID": "about.html#looking-ahead",
+    "href": "about.html#looking-ahead",
+    "title": "Milena Magnano Miranda",
+    "section": "Looking ahead",
+    "text": "Looking ahead\n\nWhere I am going\nI see myself as someone who’s constantly growing and exploring different perspectives, especially through my international experiences.\nI’m naturally curious and drawn to understanding people, ideas, and the world around me more deeply. I enjoy making sense of things, connecting what I learn, what I experience, and how I see the world, and turning that into something meaningful in my own way.\nMore than anything, I value growth, new experiences, and staying open to change while still being true to who I am."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hello, my name is Milena!",
+    "section": "",
+    "text": "Marketing · Business Analytics · Strategy\n\n\n\nI am a marketing professional with a growing interest in Business Analytics. My work brings together communication, strategic thinking, and a genuine curiosity about how data can support better decisions.\n\n\nLinkedIn · GitHub · Contact"
+  },
+  {
+    "objectID": "index.html#a-little-about-what-i-do",
+    "href": "index.html#a-little-about-what-i-do",
+    "title": "Hello, my name is Milena!",
+    "section": "A little about what I do",
+    "text": "A little about what I do\n\nMy work is shaped by communication, analysis, and strategy. I enjoy connecting ideas, people, and information in ways that create clarity and real value.\n\n\n\n\n\n\n\nStrategic marketing\nI enjoy thinking about positioning, audience understanding, and the bigger purpose behind a brand. For me, good marketing is not only creative, but also intentional and well grounded.\n\n\n\n\n\n\n\nInsight & analysis\nI am especially interested in the way data can make things clearer. I like using analysis to understand performance, identify opportunities, and support more confident decisions.\n\n\n\n\n\n\n\nGlobal perspective\nLiving abroad has expanded the way I see the world and the way I work. It has made me more adaptable, more open, and even more curious about people, ideas, and different perspectives."
+  },
+  {
+    "objectID": "index.html#beyond-the-professional-title",
+    "href": "index.html#beyond-the-professional-title",
+    "title": "Hello, my name is Milena!",
+    "section": "Beyond the professional title",
+    "text": "Beyond the professional title\n\n\n\n“\n\nA mind that is stretched by a new experience can never go back to its old dimensions.\n\nOliver Wendell Holmes Sr.\n\n\n\nWhat matters to me\n\nClear and thoughtful communication\n\nCreativity grounded in evidence\n\nCuriosity with purpose\n\nHuman connection and cultural exchange\n\nWork that feels meaningful and useful"
+  },
+  {
+    "objectID": "index.html#what-you-will-find-here",
+    "href": "index.html#what-you-will-find-here",
+    "title": "Hello, my name is Milena!",
+    "section": "What you will find here",
+    "text": "What you will find here\n\nThis portfolio was created to present both my professional path and a little of who I am beyond my CV.\n\n\n\n\n\n\n\nSelected projects\nA closer look at projects connected to strategy, analytics, and business thinking, with a focus on how ideas can be applied in practice.\n\n\n\n\n\n\n\nAcademic path\nMy educational background, the experiences that shaped me, and the transition that brought me to Ireland.\n\n\n\n\n\n\n\nPersonal perspective\nThe values, curiosity, and motivation that influence the way I approach work, learning, and new challenges."
+  },
+  {
+    "objectID": "index.html#looking-ahead",
+    "href": "index.html#looking-ahead",
+    "title": "Hello, my name is Milena!",
+    "section": "Looking ahead",
+    "text": "Looking ahead\n\nWhere I am heading\nI am building a path that brings together marketing expertise, analytical capability, and an increasingly business strategic perspective.\nMy goal is to keep growing into a professional who can turn data into insight, insight into strategy, and strategy into decisions that create real business value.\n\nView My Work Get in Touch"
+  },
+  {
+    "objectID": "projects/list/copywriter.html#overview",
+    "href": "projects/list/copywriter.html#overview",
+    "title": "SEO Copywriting Project",
+    "section": "Overview",
+    "text": "Overview\nThis project focused on creating written content for a digital context, with attention to both search visibility and reader experience.\nThe goal was not only to write clearly, but to build content that felt relevant, structured, and aligned with the intended audience."
+  },
+  {
+    "objectID": "projects/list/copywriter.html#project-focus",
+    "href": "projects/list/copywriter.html#project-focus",
+    "title": "SEO Copywriting Project",
+    "section": "Project focus",
+    "text": "Project focus\n\nSEO-oriented writing\n\nClear and engaging structure\n\nAudience relevance\n\nConsistency in tone of voice\n\nDigital communication strategy"
+  },
+  {
+    "objectID": "projects/list/copywriter.html#what-i-developed",
+    "href": "projects/list/copywriter.html#what-i-developed",
+    "title": "SEO Copywriting Project",
+    "section": "What I developed",
+    "text": "What I developed\nThrough this project, I worked on the connection between content creation and strategic communication.\nIt involved thinking carefully about how writing can support visibility, readability, and brand positioning at the same time.\nIt also strengthened my understanding of how SEO is not only technical, but also closely related to structure, intention, and the way information is presented to real people."
+  },
+  {
+    "objectID": "projects/list/copywriter.html#why-this-project-matters",
+    "href": "projects/list/copywriter.html#why-this-project-matters",
+    "title": "SEO Copywriting Project",
+    "section": "Why this project matters",
+    "text": "Why this project matters\nThis project reflects an important part of my profile: the ability to combine communication with strategy.\nIt shows how I approach content not only as writing, but as something that can support business goals, user experience, and digital performance."
+  },
+  {
+    "objectID": "projects/list/copywriter.html#key-takeaway",
+    "href": "projects/list/copywriter.html#key-takeaway",
+    "title": "SEO Copywriting Project",
+    "section": "Key takeaway",
+    "text": "Key takeaway\nOne of the main lessons from this work was understanding that effective copywriting is not just about writing well — it is about writing with intention, structure, and purpose."
+  },
+  {
+    "objectID": "projects/list/copywriter.html#project-files",
+    "href": "projects/list/copywriter.html#project-files",
+    "title": "SEO Copywriting Project",
+    "section": "Project files",
+    "text": "Project files\nThe materials related to this project are available in the folder below.\nView Google Drive Folder"
+  },
+  {
+    "objectID": "projects/list/notebooks/BERT_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html",
+    "href": "projects/list/notebooks/BERT_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html",
+    "title": "Milena Magnano Miranda",
+    "section": "",
+    "text": "import torch\nprint(\"CUDA available:\", torch.cuda.is_available())\nif torch.cuda.is_available():\n    print(\"GPU:\", torch.cuda.get_device_name(0))\n\nCUDA available: True\nGPU: Tesla T4\n\n\nPASSO 1 — Instalar bibliotecas\n\n!pip -q install -U transformers datasets accelerate scikit-learn\n\n\nimport pandas as pd, numpy as np\nimport transformers, datasets, sklearn\nprint(\"pandas:\", pd.__version__)\nprint(\"numpy:\", np.__version__)\nprint(\"transformers:\", transformers.__version__)\nprint(\"datasets:\", datasets.__version__)\n\npandas: 2.2.2\nnumpy: 2.0.2\ntransformers: 5.5.3\ndatasets: 4.8.4\n\n\n\nfrom google.colab import files\nuploaded = files.upload()\n\n\n     \n     \n      Upload widget is only available when the cell has been executed in the\n      current browser session. Please rerun this cell to enable.\n      \n       \n\n\nSaving McDonald_s_Reviews.csv to McDonald_s_Reviews (1).csv\n\n\n\nimport pandas as pd\n\nfilename = list(uploaded.keys())[0]\nprint(\"Arquivo:\", filename)\n\n# reading encoding\ntry:\n    df = pd.read_csv(f\"/content/{filename}\", encoding=\"utf-8\", low_memory=False)\nexcept:\n    df = pd.read_csv(f\"/content/{filename}\", encoding=\"latin1\", low_memory=False)\n\nprint(\"Tamanho (linhas, colunas):\", df.shape)\nprint(\"Colunas:\", df.columns.tolist())\ndf.head(5)\n\nArquivo: McDonald_s_Reviews (1).csv\nTamanho (linhas, colunas): (33396, 10)\nColunas: ['reviewer_id', 'store_name', 'category', 'store_address', 'latitude ', 'longitude', 'rating_count', 'review_time', 'review', 'rating']\n\n\n\n    \n\n\n\n\n\n\nreviewer_id\nstore_name\ncategory\nstore_address\nlatitude\nlongitude\nrating_count\nreview_time\nreview\nrating\n\n\n\n\n0\n1\nMcDonald's\nFast food restaurant\n13749 US-183 Hwy, Austin, TX 78750, United States\n30.460718\n-97.792874\n1,240\n3 months ago\nWhy does it look like someone spit on my food?...\n1 star\n\n\n1\n2\nMcDonald's\nFast food restaurant\n13749 US-183 Hwy, Austin, TX 78750, United States\n30.460718\n-97.792874\n1,240\n5 days ago\nIt'd McDonalds. It is what it is as far as the...\n4 stars\n\n\n2\n3\nMcDonald's\nFast food restaurant\n13749 US-183 Hwy, Austin, TX 78750, United States\n30.460718\n-97.792874\n1,240\n5 days ago\nMade a mobile order got to the speaker and che...\n1 star\n\n\n3\n4\nMcDonald's\nFast food restaurant\n13749 US-183 Hwy, Austin, TX 78750, United States\n30.460718\n-97.792874\n1,240\na month ago\nMy mc. Crispy chicken sandwich was ï¿½ï¿½ï¿½ï¿...\n5 stars\n\n\n4\n5\nMcDonald's\nFast food restaurant\n13749 US-183 Hwy, Austin, TX 78750, United States\n30.460718\n-97.792874\n1,240\n2 months ago\nI repeat my order 3 times in the drive thru, a...\n1 star\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\nDescription\n\nimport numpy as np\n\n# Missing values (%)\nmissing_pct = (df.isna().mean() * 100).sort_values(ascending=False)\ndisplay(pd.DataFrame({\"missing_%\": missing_pct}).head(15))\n\n# Text size (chars)\nTEXT_COL = \"review\"\ntext_series = df[TEXT_COL].astype(str).str.strip()\nchar_len = text_series.str.len()\ndisplay(char_len.describe(percentiles=[0.5, 0.9, 0.95, 0.99]))\n\n\n    \n\n\n\n\n\n\nmissing_%\n\n\n\n\nlatitude\n1.976285\n\n\nlongitude\n1.976285\n\n\nstore_name\n0.000000\n\n\nreviewer_id\n0.000000\n\n\nstore_address\n0.000000\n\n\ncategory\n0.000000\n\n\nrating_count\n0.000000\n\n\nreview_time\n0.000000\n\n\nreview\n0.000000\n\n\nrating\n0.000000\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\n\n\n\n\n\n\n\nreview\n\n\n\n\ncount\n33396.000000\n\n\nmean\n125.783806\n\n\nstd\n184.066319\n\n\nmin\n1.000000\n\n\n50%\n63.000000\n\n\n90%\n315.000000\n\n\n95%\n453.000000\n\n\n99%\n882.000000\n\n\nmax\n3115.000000\n\n\n\n\ndtype: float64\n\n\nCleaning + Binary Label (NEG/POS)\nreview as text rating as rate (ex.: “1 star”, “4 stars”) label: 1–2 =&gt; 0 (negative) 4–5 =&gt; 1 (positive) 3 =&gt; remove\n\nimport re\nimport numpy as np\n\nTEXT_COL = \"review\"\nRATING_COL = \"rating\"\n\ndef parse_rating(x):\n    if pd.isna(x):\n        return np.nan\n    s = str(x).strip().lower()\n    m = re.search(r\"\\b([1-5])\\b\", s)\n    return int(m.group(1)) if m else np.nan\n\nwork = df[[TEXT_COL, RATING_COL]].copy()\n\n# cleaning text\nwork[TEXT_COL] = work[TEXT_COL].astype(str).str.strip()\nwork = work[work[TEXT_COL].notna() & (work[TEXT_COL].str.len() &gt; 0)]\n\n# rating number\nwork[\"rating_int\"] = work[RATING_COL].apply(parse_rating)\nwork = work[work[\"rating_int\"].between(1, 5)].copy()\n\n# binary label\nwork[\"label\"] = np.where(work[\"rating_int\"].isin([1,2]), 0,\n                  np.where(work[\"rating_int\"].isin([4,5]), 1, np.nan))\n\n# remove neutrals (3)\nwork = work.dropna(subset=[\"label\"]).copy()\nwork[\"label\"] = work[\"label\"].astype(int)\n\n# remove duplicates\nwork = work.drop_duplicates(subset=[TEXT_COL])\n\nprint(\"Depois do cleaning + labels:\", work.shape)\nprint(\"Classes (0=neg, 1=pos):\")\nprint(work[\"label\"].value_counts())\n\nwork.head(3)\n\nDepois do cleaning + labels: (19196, 4)\nClasses (0=neg, 1=pos):\nlabel\n1    9737\n0    9459\nName: count, dtype: int64\n\n\n\n    \n\n\n\n\n\n\nreview\nrating\nrating_int\nlabel\n\n\n\n\n0\nWhy does it look like someone spit on my food?...\n1 star\n1\n0\n\n\n1\nIt'd McDonalds. It is what it is as far as the...\n4 stars\n4\n1\n\n\n2\nMade a mobile order got to the speaker and che...\n1 star\n1\n0\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\nCreate a smaller dataset (for faster training)\n\nSAMPLE_PER_CLASS = 5000\n\nneg = work[work[\"label\"] == 0].sample(n=min(SAMPLE_PER_CLASS, (work[\"label\"]==0).sum()), random_state=42)\npos = work[work[\"label\"] == 1].sample(n=min(SAMPLE_PER_CLASS, (work[\"label\"]==1).sum()), random_state=42)\n\nwork_small = pd.concat([neg, pos]).sample(frac=1, random_state=42).reset_index(drop=True)\n\nprint(\"work_small:\", work_small.shape)\nprint(work_small[\"label\"].value_counts())\n\nwork_small: (10000, 4)\nlabel\n1    5000\n0    5000\nName: count, dtype: int64\n\n\nSplit (train/val/test = 80/10/10)\n\nfrom sklearn.model_selection import train_test_split\nimport numpy as np\nimport pandas as pd\n\n\nwork_small = pd.DataFrame(work_small)\nwork_small[\"label\"] = work_small[\"label\"].astype(int)\nwork_small[\"review\"] = work_small[\"review\"].astype(str)\n\nX = work_small[\"review\"].to_numpy()\ny = work_small[\"label\"].to_numpy()\n\nX_train, X_temp, y_train, y_temp = train_test_split(\n    X, y, test_size=0.20, random_state=42, stratify=y\n)\nX_val, X_test, y_val, y_test = train_test_split(\n    X_temp, y_temp, test_size=0.50, random_state=42, stratify=y_temp\n)\n\nprint(\"Train:\", len(X_train), \"Val:\", len(X_val), \"Test:\", len(X_test))\nprint(\"Train counts:\", np.bincount(y_train))\nprint(\"Val counts:\", np.bincount(y_val))\nprint(\"Test counts:\", np.bincount(y_test))\n\nTrain: 8000 Val: 1000 Test: 1000\nTrain counts: [4000 4000]\nVal counts: [500 500]\nTest counts: [500 500]\n\n\nPrepare Dataset HuggingFace\n\nfrom datasets import Dataset, DatasetDict\nimport pandas as pd\n\ntrain_df = pd.DataFrame({\"text\": X_train, \"label\": y_train})\nval_df   = pd.DataFrame({\"text\": X_val, \"label\": y_val})\ntest_df  = pd.DataFrame({\"text\": X_test, \"label\": y_test})\n\nds = DatasetDict({\n    \"train\": Dataset.from_pandas(train_df, preserve_index=False),\n    \"validation\": Dataset.from_pandas(val_df, preserve_index=False),\n    \"test\": Dataset.from_pandas(test_df, preserve_index=False),\n})\nds\n\nDatasetDict({\n    train: Dataset({\n        features: ['text', 'label'],\n        num_rows: 8000\n    })\n    validation: Dataset({\n        features: ['text', 'label'],\n        num_rows: 1000\n    })\n    test: Dataset({\n        features: ['text', 'label'],\n        num_rows: 1000\n    })\n})\n\n\nTokenização (WordPiece) with BERT\n\nfrom transformers import AutoTokenizer, DataCollatorWithPadding\n\nMODEL_NAME = \"bert-base-uncased\"  # WordPiece\nMAX_LEN = 128\n\ntokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)\n\ndef tokenize(batch):\n    return tokenizer(batch[\"text\"], truncation=True, max_length=MAX_LEN)\n\ntokenized = ds.map(tokenize, batched=True, remove_columns=[\"text\"])\ndata_collator = DataCollatorWithPadding(tokenizer=tokenizer)\n\ntokenized\n\n/usr/local/lib/python3.12/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning: \nThe secret `HF_TOKEN` does not exist in your Colab secrets.\nTo authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.\nYou will be able to reuse this secret in all of your notebooks.\nPlease note that authentication is recommended but still optional to access public models or datasets.\n  warnings.warn(\nWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\nWARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\n\n\n\n\n\n\n\n\n\n\nDatasetDict({\n    train: Dataset({\n        features: ['label', 'input_ids', 'token_type_ids', 'attention_mask'],\n        num_rows: 8000\n    })\n    validation: Dataset({\n        features: ['label', 'input_ids', 'token_type_ids', 'attention_mask'],\n        num_rows: 1000\n    })\n    test: Dataset({\n        features: ['label', 'input_ids', 'token_type_ids', 'attention_mask'],\n        num_rows: 1000\n    })\n})\n\n\ntraining BERT (fine-tuning) with GPU (fp16)\n\nimport numpy as np\nimport torch\nfrom sklearn.metrics import accuracy_score, precision_recall_fscore_support, classification_report, confusion_matrix\n\nfrom transformers import (\n    AutoModelForSequenceClassification,\n    TrainingArguments,\n    Trainer,\n    logging as hf_logging,\n)\n\n# 1) shut down progress bar of transformers/notebook\nhf_logging.disable_progress_bar()\n\ndef compute_metrics(eval_pred):\n    logits, labels = eval_pred\n    preds = np.argmax(logits, axis=-1)\n    acc = accuracy_score(labels, preds)\n    p, r, f1, _ = precision_recall_fscore_support(labels, preds, average=\"binary\", zero_division=0)\n    return {\"accuracy\": acc, \"precision\": p, \"recall\": r, \"f1\": f1}\n\nMODEL_NAME = \"bert-base-uncased\"\nmodel = AutoModelForSequenceClassification.from_pretrained(MODEL_NAME, num_labels=2)\n\ntraining_args = TrainingArguments(\n    output_dir=\"bert_mcd_sentiment\",\n    eval_strategy=\"epoch\",\n    save_strategy=\"no\",\n    learning_rate=2e-5,\n    per_device_train_batch_size=16,\n    per_device_eval_batch_size=32,\n    num_train_epochs=2,\n    weight_decay=0.01,\n    fp16=True,\n    report_to=\"none\",\n    seed=42,\n    disable_tqdm=True,\n)\n\ntrainer = Trainer(\n    model=model,\n    args=training_args,\n    train_dataset=tokenized[\"train\"],\n    eval_dataset=tokenized[\"validation\"],\n    data_collator=data_collator,\n    compute_metrics=compute_metrics,\n)\n\n# 2) train\ntrainer.train()\n\n# 3) evaluation\ntest_metrics = trainer.evaluate(tokenized[\"test\"])\nprint(\"TEST metrics:\", test_metrics)\n\npred = trainer.predict(tokenized[\"test\"])\ny_pred = np.argmax(pred.predictions, axis=-1)\n\nprint(\"Confusion matrix:\\n\", confusion_matrix(y_test, y_pred))\nprint(\"\\nClassification report:\\n\", classification_report(y_test, y_pred, digits=4))\n\n\nBertForSequenceClassification LOAD REPORT from: bert-base-uncased\n\nKey                                        | Status     | \n\n-------------------------------------------+------------+-\n\ncls.predictions.transform.dense.weight     | UNEXPECTED | \n\ncls.predictions.transform.dense.bias       | UNEXPECTED | \n\ncls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n\ncls.seq_relationship.bias                  | UNEXPECTED | \n\ncls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n\ncls.seq_relationship.weight                | UNEXPECTED | \n\ncls.predictions.bias                       | UNEXPECTED | \n\nclassifier.bias                            | MISSING    | \n\nclassifier.weight                          | MISSING    | \n\n\n\nNotes:\n\n- UNEXPECTED:   can be ignored when loading from different task/architecture; not ok if you expect identical arch.\n\n- MISSING:  those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n\n\n\n\n{'loss': '0.284', 'grad_norm': '7.466', 'learning_rate': '1.002e-05', 'epoch': '1'}\n{'eval_loss': '0.2216', 'eval_accuracy': '0.931', 'eval_precision': '0.9136', 'eval_recall': '0.952', 'eval_f1': '0.9324', 'eval_runtime': '1.753', 'eval_samples_per_second': '570.6', 'eval_steps_per_second': '18.26', 'epoch': '1'}\n{'loss': '0.1585', 'grad_norm': '2.197', 'learning_rate': '2e-08', 'epoch': '2'}\n{'eval_loss': '0.2485', 'eval_accuracy': '0.923', 'eval_precision': '0.9107', 'eval_recall': '0.938', 'eval_f1': '0.9241', 'eval_runtime': '1.734', 'eval_samples_per_second': '576.8', 'eval_steps_per_second': '18.46', 'epoch': '2'}\n{'train_runtime': '121', 'train_samples_per_second': '132.2', 'train_steps_per_second': '8.264', 'train_loss': '0.2212', 'epoch': '2'}\n{'eval_loss': '0.2336', 'eval_accuracy': '0.927', 'eval_precision': '0.9279', 'eval_recall': '0.926', 'eval_f1': '0.9269', 'eval_runtime': '1.728', 'eval_samples_per_second': '578.6', 'eval_steps_per_second': '18.52', 'epoch': '2'}\nTEST metrics: {'eval_loss': 0.23360250890254974, 'eval_accuracy': 0.927, 'eval_precision': 0.9278557114228457, 'eval_recall': 0.926, 'eval_f1': 0.9269269269269269, 'eval_runtime': 1.7283, 'eval_samples_per_second': 578.616, 'eval_steps_per_second': 18.516, 'epoch': 2.0}\nConfusion matrix:\n [[464  36]\n [ 37 463]]\n\nClassification report:\n               precision    recall  f1-score   support\n\n           0     0.9261    0.9280    0.9271       500\n           1     0.9279    0.9260    0.9269       500\n\n    accuracy                         0.9270      1000\n   macro avg     0.9270    0.9270    0.9270      1000\nweighted avg     0.9270    0.9270    0.9270      1000\n\n\n\n\ntest_out = test_df.copy()\ntest_out[\"bert_pred\"] = y_pred\ntest_out.to_csv(\"/content/mcd_test_with_bert_preds.csv\", index=False)\n\nfrom google.colab import files\nfiles.download(\"/content/mcd_test_with_bert_preds.csv\")\n\n\n\n\n\n\n\n\nimport pandas as pd\n\nmetrics_table = pd.DataFrame([\n    {\"Metric\": \"Accuracy\", \"Value\": test_metrics[\"eval_accuracy\"]},\n    {\"Metric\": \"Precision (Positive=1)\", \"Value\": test_metrics[\"eval_precision\"]},\n    {\"Metric\": \"Recall (Positive=1)\", \"Value\": test_metrics[\"eval_recall\"]},\n    {\"Metric\": \"F1 (Positive=1)\", \"Value\": test_metrics[\"eval_f1\"]},\n])\n\nmetrics_table[\"Value\"] = metrics_table[\"Value\"].round(4)\nmetrics_table\n\n\n    \n\n\n\n\n\n\nMetric\nValue\n\n\n\n\n0\nAccuracy\n0.9270\n\n\n1\nPrecision (Positive=1)\n0.9279\n\n\n2\nRecall (Positive=1)\n0.9260\n\n\n3\nF1 (Positive=1)\n0.9269\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\n\nimport pandas as pd\nfrom sklearn.metrics import confusion_matrix\n\ncm = confusion_matrix(y_test, y_pred)  # [[TN, FP],[FN, TP]]\n\ncm_table = pd.DataFrame(\n    cm,\n    index=[\"Actual Negative (0)\", \"Actual Positive (1)\"],\n    columns=[\"Predicted Negative (0)\", \"Predicted Positive (1)\"]\n)\ncm_table\n\n\n    \n\n\n\n\n\n\nPredicted Negative (0)\nPredicted Positive (1)\n\n\n\n\nActual Negative (0)\n464\n36\n\n\nActual Positive (1)\n37\n463\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\n\nfrom sklearn.metrics import classification_report\nimport pandas as pd\n\nreport = classification_report(y_test, y_pred, output_dict=True)\nclass_table = pd.DataFrame({\n    \"Class\": [\"Negative (0)\", \"Positive (1)\"],\n    \"Precision\": [report[\"0\"][\"precision\"], report[\"1\"][\"precision\"]],\n    \"Recall\":    [report[\"0\"][\"recall\"],    report[\"1\"][\"recall\"]],\n    \"F1-score\":  [report[\"0\"][\"f1-score\"],  report[\"1\"][\"f1-score\"]],\n})\nclass_table = class_table.round(4)\nclass_table\n\n\n    \n\n\n\n\n\n\nClass\nPrecision\nRecall\nF1-score\n\n\n\n\n0\nNegative (0)\n0.9261\n0.928\n0.9271\n\n\n1\nPositive (1)\n0.9279\n0.926\n0.9269\n\n\n\n\n\n    \n      \n  \n    \n      \n  \n    \n  \n    \n    \n  \n\n    \n  \n  \n    \n  \n\n\n\nimport matplotlib.pyplot as plt\n\nplt.figure(figsize=(5,3))\nplt.bar([\"Negative (0)\", \"Positive (1)\"], [report[\"0\"][\"f1-score\"], report[\"1\"][\"f1-score\"]])\nplt.title(\"BERT Performance (F1-score by Class)\")\nplt.ylabel(\"F1-score\")\nplt.ylim(0, 1)\nplt.show()\n\n\n\n\n\n\n\n\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nplt.figure(figsize=(5,4))\nplt.imshow(cm, interpolation=\"nearest\")\nplt.title(\"Confusion Matrix (BERT)\")\nplt.xticks([0,1], [\"Pred Neg (0)\", \"Pred Pos (1)\"])\nplt.yticks([0,1], [\"Actual Neg (0)\", \"Actual Pos (1)\"])\n\n# colocar números nas células\nfor i in range(2):\n    for j in range(2):\n        plt.text(j, i, str(cm[i, j]), ha=\"center\", va=\"center\")\n\nplt.colorbar()\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\n\nimport matplotlib.pyplot as plt\n\ndef save_table_as_image(df_table, filename, title=None):\n    fig, ax = plt.subplots(figsize=(6, 1 + 0.35*len(df_table)))\n    ax.axis(\"off\")\n    if title:\n        ax.set_title(title, pad=10)\n\n    tbl = ax.table(\n        cellText=df_table.values,\n        colLabels=df_table.columns,\n        cellLoc=\"center\",\n        loc=\"center\"\n    )\n    tbl.auto_set_font_size(False)\n    tbl.set_fontsize(10)\n    tbl.scale(1, 1.2)\n\n    plt.savefig(filename, dpi=300, bbox_inches=\"tight\")\n    plt.show()\n\nsave_table_as_image(metrics_table, \"bert_metrics_table.png\", title=\"BERT Test Metrics\")"
+  },
+  {
+    "objectID": "projects/list/python.html#overview",
+    "href": "projects/list/python.html#overview",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Overview",
+    "text": "Overview\nThis project explores how text analytics can support business decision-making by automatically classifying customer reviews as positive or negative.\nThe main objective was to support complaint triage, helping teams prioritise negative feedback and reducing manual analysis."
+  },
+  {
+    "objectID": "projects/list/python.html#business-context",
+    "href": "projects/list/python.html#business-context",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Business Context",
+    "text": "Business Context\nCustomer reviews contain valuable insights, but analysing them manually at scale is inefficient.\nA sentiment classification system can help companies:\n\ndetect service issues faster\n\nprioritise complaints\n\nsupport decision-making with data"
+  },
+  {
+    "objectID": "projects/list/python.html#dataset-and-preparation",
+    "href": "projects/list/python.html#dataset-and-preparation",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Dataset and Preparation",
+    "text": "Dataset and Preparation\nThe dataset used McDonald’s customer reviews, with labels derived from ratings:\n\nNegative → 1–2 stars\n\nPositive → 4–5 stars\n\nNeutral → excluded\n\nThe preparation process included cleaning the dataset, removing duplicates, extracting ratings, and mapping binary labels for the classification task."
+  },
+  {
+    "objectID": "projects/list/python.html#executable-python-example",
+    "href": "projects/list/python.html#executable-python-example",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Executable Python Example",
+    "text": "Executable Python Example\nTo illustrate part of the analysis directly on this page, the code below compares the performance of the two approaches used in the project.\n\nimport pandas as pd\n\nresults = pd.DataFrame({\n    \"Model\": [\"BERT\", \"Llama 3\"],\n    \"Accuracy\": [0.9270, 0.9200],\n    \"Main Strength\": [\n        \"More stable and scalable\",\n        \"Higher sensitivity to negative reviews\"\n    ]\n})\n\nresults\n\n\n\n\n\n\n\n\nModel\nAccuracy\nMain Strength\n\n\n\n\n0\nBERT\n0.927\nMore stable and scalable\n\n\n1\nLlama 3\n0.920\nHigher sensitivity to negative reviews\n\n\n\n\n\n\n\n\nbest_model = results.loc[results[\"Accuracy\"].idxmax(), \"Model\"]\nbest_accuracy = results[\"Accuracy\"].max()\n\nprint(f\"The highest accuracy in this comparison was achieved by {best_model} ({best_accuracy:.4f}).\")\n\nThe highest accuracy in this comparison was achieved by BERT (0.9270)."
+  },
+  {
+    "objectID": "projects/list/python.html#model-1-bert",
+    "href": "projects/list/python.html#model-1-bert",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Model 1: BERT",
+    "text": "Model 1: BERT\nThe first notebook presents a supervised approach using bert-base-uncased, fine-tuned for binary sentiment classification.\nIt includes:\n\npreprocessing\n\nlabel mapping\n\ntrain/test split\n\ntokenisation\n\nmodel training\n\nevaluation"
+  },
+  {
+    "objectID": "projects/list/python.html#model-2-llama-3",
+    "href": "projects/list/python.html#model-2-llama-3",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Model 2: Llama 3",
+    "text": "Model 2: Llama 3\nThe second notebook presents a zero-shot generative AI approach using Llama 3 via Ollama.\nInstead of training a classifier, reviews are classified through prompting, allowing a comparison between a fine-tuned model and a prompt-based approach."
+  },
+  {
+    "objectID": "projects/list/python.html#results",
+    "href": "projects/list/python.html#results",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Results",
+    "text": "Results\nBoth approaches achieved strong performance, but with different strengths.\n\nBERT\n\nAccuracy: 0.9270\nMore stable and scalable\n\n\n\nLlama 3\n\nAccuracy: 0.9200\nHigher sensitivity to negative reviews"
+  },
+  {
+    "objectID": "projects/list/python.html#business-takeaway",
+    "href": "projects/list/python.html#business-takeaway",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Business Takeaway",
+    "text": "Business Takeaway\nFrom a deployment perspective, BERT is the more suitable model for large-scale business use because of its consistency and predictability.\nIt is easier to integrate into automated pipelines and operational workflows."
+  },
+  {
+    "objectID": "projects/list/python.html#reflection",
+    "href": "projects/list/python.html#reflection",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Reflection",
+    "text": "Reflection\nThis project helped me connect technical implementation with real business relevance.\nIt showed how machine learning can support faster and more informed decision-making in customer experience analysis."
+  },
+  {
+    "objectID": "projects/list/python.html#project-files",
+    "href": "projects/list/python.html#project-files",
+    "title": "Sentiment Analysis for Customer Review Triage",
+    "section": "Project Files",
+    "text": "Project Files\nThe full notebooks are available below:\n\nBERT Notebook\nGenAI Notebook"
+  }
+]

@@ -1,0 +1,163 @@
+---
+title: "Sentiment Analysis for Customer Review Triage"
+description: "Project comparing BERT and Generative AI for sentiment classification."
+author: "Milena Magnano Miranda"
+date: 2026-04-01
+categories: [Python, NLP, Business Analytics]
+image: /images/python.png
+---
+
+## Project
+
+# Sentiment Analysis for Customer Review Triage
+
+A project comparing **BERT** and **Generative AI (Llama 3)** for classifying customer reviews in a business context.
+
+[View BERT Notebook](/projects/list/notebooks/BERT_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html){.hero-btn .hero-btn-primary target="_blank"}
+[View GenAI Notebook](/projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html){.hero-btn .hero-btn-secondary target="_blank"}
+
+---
+
+::: {.project-grid}
+
+::: {.project-card}
+## Overview
+
+This project explores how text analytics can support business decision-making by automatically classifying customer reviews as **positive** or **negative**.
+
+The main objective was to support **complaint triage**, helping teams prioritise negative feedback and reducing manual analysis.
+:::
+
+::: {.project-card}
+## Business Context
+
+Customer reviews contain valuable insights, but analysing them manually at scale is inefficient.
+
+A sentiment classification system can help companies:
+
+- detect service issues faster  
+- prioritise complaints  
+- support decision-making with data  
+:::
+
+:::
+
+---
+
+::: {.project-card}
+## Dataset and Preparation
+
+The dataset used McDonald’s customer reviews, with labels derived from ratings:
+
+- **Negative** → 1–2 stars  
+- **Positive** → 4–5 stars  
+- **Neutral** → excluded  
+
+The preparation process included cleaning the dataset, removing duplicates, extracting ratings, and mapping binary labels for the classification task.
+:::
+
+---
+
+## Executable Python Example
+
+To illustrate part of the analysis directly on this page, the code below compares the performance of the two approaches used in the project.
+
+```{python}
+import pandas as pd
+
+results = pd.DataFrame({
+    "Model": ["BERT", "Llama 3"],
+    "Accuracy": [0.9270, 0.9200],
+    "Main Strength": [
+        "More stable and scalable",
+        "Higher sensitivity to negative reviews"
+    ]
+})
+
+results
+```
+
+```{python}
+best_model = results.loc[results["Accuracy"].idxmax(), "Model"]
+best_accuracy = results["Accuracy"].max()
+
+print(f"The highest accuracy in this comparison was achieved by {best_model} ({best_accuracy:.4f}).")
+```
+
+---
+
+::: {.project-grid}
+
+::: {.project-card}
+## Model 1: BERT
+
+The first notebook presents a supervised approach using **bert-base-uncased**, fine-tuned for binary sentiment classification.
+
+It includes:
+
+- preprocessing  
+- label mapping  
+- train/test split  
+- tokenisation  
+- model training  
+- evaluation  
+:::
+
+::: {.project-card}
+## Model 2: Llama 3
+
+The second notebook presents a **zero-shot generative AI approach** using Llama 3 via Ollama.
+
+Instead of training a classifier, reviews are classified through prompting, allowing a comparison between a fine-tuned model and a prompt-based approach.
+:::
+
+:::
+
+---
+
+::: {.project-card}
+## Results
+
+Both approaches achieved strong performance, but with different strengths.
+
+### BERT
+- Accuracy: **0.9270**
+- More stable and scalable
+
+### Llama 3
+- Accuracy: **0.9200**
+- Higher sensitivity to negative reviews
+:::
+
+---
+
+::: {.project-grid}
+
+::: {.project-card .soft-tint}
+## Business Takeaway
+
+From a deployment perspective, **BERT** is the more suitable model for large-scale business use because of its consistency and predictability.
+
+It is easier to integrate into automated pipelines and operational workflows.
+:::
+
+::: {.project-card .soft-tint}
+## Reflection
+
+This project helped me connect technical implementation with real business relevance.
+
+It showed how machine learning can support faster and more informed decision-making in customer experience analysis.
+:::
+
+:::
+
+---
+
+::: {.project-link-box}
+## Project Files
+
+The full notebooks are available below:
+
+- [BERT Notebook](/projects/list/notebooks/BERT_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html)
+- [GenAI Notebook](/projects/list/notebooks/GEN_AI_NOTEBOOK_MILENA_MAGNANO_MIRANDA.html)
+:::

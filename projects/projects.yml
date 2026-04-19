@@ -1,0 +1,14 @@
+- title: "Exploratory Data Analysis with Python"
+  description: "A Python-based project focused on data cleaning, exploratory analysis, visualisation, and insight generation."
+  path: list/python.qmd
+  image: ../images/python.png
+
+- title: "Social Media Campaign Analysis"
+  description: "A marketing project centred on campaign performance, KPI tracking, and data-informed optimisation."
+  path: list/marketing.qmd
+  image: ../images/behance.png
+
+- title: "SEO Copywriting Project"
+  description: "A content-focused project developed for digital communication, with an emphasis on SEO, clarity, and brand voice."
+  path: list/copywriter.qmd
+  image: ../images/copy.png

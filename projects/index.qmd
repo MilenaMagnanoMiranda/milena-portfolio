@@ -1,0 +1,22 @@
+---
+listing:
+  contents: projects.yml
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  page-size: 12
+---
+
+<div class="projects-hero">
+  <div class="eyebrow">Selected Work</div>
+  <h1>Projects that reflect how I think, create, and analyse.</h1>
+  <p class="projects-lead">
+    A curated selection of academic and professional work across <strong>marketing, strategy, communication, and analytics</strong>.
+  </p>
+  <p class="projects-sublead">
+    These projects represent different parts of my journey so far: from analytical work in Python to marketing and content-focused projects connected to performance, creativity, and decision-making.
+  </p>
+</div>
